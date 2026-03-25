@@ -1,0 +1,7 @@
+Open Source Manifesto
+----------------------
+Date: 25 March 2026
+
+I regularly use git, which reflects the idea of freedom.
+In the future, I aim to build a smart code collaboration platform and share it freely.
+I believe open source promotes collaboration, transparency, and innovation.
